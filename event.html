@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pixoul — Event</title>
+  <link rel="preload" href="assets/fonts/ChillPixels-Matrix.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/SourceCodeVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Pixoul home">Pixoul</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="event.html" aria-current="page">Event</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero hero-event" role="banner">
+    <div class="container">
+      <h1 class="hero-title">Pixoul Pop-Up Event</h1>
+
+      <p class="event-meta"><strong>Date:</strong> <span id="eventDateLabel">2025-07-25 14:00</span> · <strong>Location:</strong> Calgary</p>
+      <p class="countdown" id="countdown" data-date="2025-07-25T14:00:00-06:00" aria-live="polite">Loading…</p>
+      <p><a class="btn" href="#map">See Location</a></p>
+
+      <!-- poster moved BELOW the button -->
+      <img src="assets/img/poster.jpg" alt="Pixoul Pop-Up event poster" class="event-poster" />
+    </div>
+  </section>
+
+  <main id="main" class="container flow">
+    <!-- HIGHLIGHTS -->
+    <section aria-labelledby="hi-title" class="section-centered">
+      <h2 id="hi-title" class="section-title">HIGHLIGHTS</h2>
+      <ul class="pill-grid">
+        <li class="pill" style="--pill: #9B3C3A;">Fresh&nbsp;News</li>
+        <li class="pill" style="--pill: #ECD776; color: #000;">Early Access to&nbsp;Beta</li>
+        <li class="pill" style="--pill: #4060A0;">Limited-edition&nbsp;Gift</li>
+        <li class="pill" style="--pill: #67AF54;">Mystery&nbsp;Luckydraw</li>
+      </ul>
+    </section>
+    <br>
+    <br>
+    <br>
+    
+
+    <!-- FAQ (accordion kept to satisfy assignment) -->
+    <section aria-labelledby="faq-title" class="section-centered">
+      <h2 id="faq-title" class="section-title">FAQ</h2>
+
+      <div class="accordion" data-accordion>
+        <h3>
+          <button class="accordion-trigger faq-q" aria-expanded="false" aria-controls="faq-1" id="faq1">
+            Do I need tickets?
+          </button>
+        </h3>
+        <div id="faq-1" class="accordion-panel faq-a" role="region" aria-labelledby="faq1" hidden>
+          <p>Please present the QR code you receive after registration to staff for scanning. Each QR code is valid for one person only.</p>
+        </div>
+
+        <h3>
+          <button class="accordion-trigger faq-q" aria-expanded="false" aria-controls="faq-2" id="faq2">
+            Can I bring my pet?
+          </button>
+        </h3>
+        <div id="faq-2" class="accordion-panel faq-a" role="region" aria-labelledby="faq2" hidden>
+          <p>We’re sorry — pets are not allowed at this event.</p>
+        </div>
+
+        <h3>
+          <button class="accordion-trigger faq-q" aria-expanded="false" aria-controls="faq-3" id="faq3">
+            How long does the event last?
+          </button>
+        </h3>
+        <div id="faq-3" class="accordion-panel faq-a" role="region" aria-labelledby="faq3" hidden>
+          <p>The event runs from 2:00 PM to 5:00 PM. Entry closes after 4:30 PM.</p>
+        </div>
+      </div>
+    </section>
+    <br>
+    <br>
+
+    <!-- LOCATION -->
+    <section aria-labelledby="map-title" id="map" class="section-centered">
+      <h2 id="map-title" class="section-title">LOCATION</h2>
+      <div class="map-embed">
+        <iframe title="Event Location Map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5014.815302745558!2d-114.0895052230681!3d51.06402447171586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x53716f9278bf7cf7%3A0x86eef9a542fca8cf!2sSAIT%20Senator%20Burns%20Building!5e0!3m2!1sen!2sca!4v1755052511321!5m2!1sen!2sca"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border:0;width:100%;height:450px;"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="event.html">Event</a></li>
+        </ul>
+      </nav>
+      <p class="copyright">© <span id="year"></span> Pixoul</p>
+    </div>
+  </footer>
+
+  <script src="js/accordion.js" defer></script>
+  <script src="js/countdown.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
